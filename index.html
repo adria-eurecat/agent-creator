@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Generador visual d'AGENT.md</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='14' y='18' width='36' height='30' rx='8' fill='%23141923'/%3E%3Ccircle cx='26' cy='33' r='4' fill='%23fcfbf8'/%3E%3Ccircle cx='38' cy='33' r='4' fill='%23fcfbf8'/%3E%3Crect x='24' y='41' width='16' height='3' rx='1.5' fill='%238c1d18'/%3E%3Crect x='29' y='10' width='6' height='10' rx='3' fill='%23141923'/%3E%3Ccircle cx='32' cy='8' r='4' fill='%238c1d18'/%3E%3Crect x='10' y='26' width='6' height='14' rx='3' fill='%23141923'/%3E%3Crect x='48' y='26' width='6' height='14' rx='3' fill='%23141923'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="header-copy">
+        <p class="eyebrow">Generador visual</p>
+        <div class="title-row">
+          <h1>Construeix un AGENT.md a mida</h1>
+          <a
+            class="header-link-button"
+            href="https://adria-eurecat.github.io/components-seminari-vibecoding/#"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Frontend Components
+          </a>
+        </div>
+        <p>
+          Tria com vols que treballi l'agent sense haver de conèixer els <strong>detalls</strong>
+          tècnics
+          <br>
+          <strong>Cada selecció</strong> afegeix <strong>instruccions concretes</strong> al document final
+          <br><br>
+        </p>
+      </div>
+    </header>
+
+    <main class="app-shell">
+      <aside class="steps-panel" aria-label="Passos del configurador">
+        <ol class="step-list">
+          <li>
+            <button type="button" class="step-item is-active" data-step-indicator="0" data-step-target="0">
+              <span>1</span>
+              <div>
+                <strong>Eina</strong>
+                <small>Framework i dependències</small>
+              </div>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="step-item" data-step-indicator="1" data-step-target="1">
+              <span>2</span>
+              <div>
+                <strong>Ús</strong>
+                <small>Tipus de frontend</small>
+              </div>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="step-item" data-step-indicator="2" data-step-target="2">
+              <span>3</span>
+              <div>
+                <strong>Disseny</strong>
+                <small>Experiència i identitat</small>
+              </div>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="step-item" data-step-indicator="3" data-step-target="3">
+              <span>4</span>
+              <div>
+                <strong>Funcions</strong>
+                <small>Backend, grafs i sortides</small>
+              </div>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="step-item" data-step-indicator="4" data-step-target="4">
+              <span>5</span>
+              <div>
+                <strong>Document</strong>
+                <small>Revisió i exportació</small>
+              </div>
+            </button>
+          </li>
+        </ol>
+        <button type="button" class="preview-open-button" id="openPreviewButton">
+          Visualitzar AGENT.md
+        </button>
+        <span class="sidebar-word-count" id="sidebarWordCount">0 paraules</span>
+      </aside>
+
+      <section class="wizard-panel" aria-live="polite">
+        <form id="agentForm">
+          <section class="wizard-step is-active" data-step="0">
+            <div class="section-heading">
+              <p class="eyebrow">Pas 1</p>
+              <h2>Tria l'<strong>eina principal</strong></h2>
+              <p>
+                Aquesta decisió marca com l'agent crearà la <strong>interfície</strong> Les opcions
+                estan descrites en <strong>llenguatge pràctic</strong> perquè no calgui dominar cada tecnologia
+              </p>
+            </div>
+
+            <div class="framework-table" role="table" aria-label="Comparativa de frameworks">
+              <div class="framework-row framework-head" role="row">
+                <span role="columnheader">Eina</span>
+                <span role="columnheader">Esforç d'inici</span>
+                <span role="columnheader">Generació amb IA</span>
+                <span role="columnheader">Quan la trio?</span>
+              </div>
+              <label class="framework-row framework-option" role="row">
+                <input type="radio" name="framework" value="vanilla" checked />
+                <span class="tool-cell"><span class="tool-mark js-mark">JS</span><strong>Vanilla JS</strong></span>
+                <span><mark class="pill good">Gairebé nul</mark></span>
+                <span><mark class="pill warn">Acceptable</mark></span>
+                <span>Per crear un <strong>dashboard</strong> o mockup ràpid i funcional</span>
+              </label>
+              <label class="framework-row framework-option" role="row">
+                <input type="radio" name="framework" value="vue" />
+                <span class="tool-cell"><span class="tool-mark vue-mark">V</span><strong>Vue 3</strong></span>
+                <span><mark class="pill info">Baix (copiar enllaç)</mark></span>
+                <span><mark class="pill good">Molt bona</mark></span>
+                <span>Vull afegir <strong>components</strong> i elements interactius a un projecte existent</span>
+              </label>
+              <label class="framework-row framework-option" role="row">
+                <input type="radio" name="framework" value="react" />
+                <span class="tool-cell"><span class="tool-mark react-mark">R</span><strong>React</strong></span>
+                <span><mark class="pill warn">Alt (instal·lar eines)</mark></span>
+                <span><mark class="pill strong">Excel·lent (estàndard)</mark></span>
+                <span>Per construir <strong>dashboards complexos</strong>, altament interactius i escalables</span>
+              </label>
+              <label class="framework-row framework-option" role="row">
+                <input type="radio" name="framework" value="angular" />
+                <span class="tool-cell"><span class="tool-mark angular-mark">A</span><strong>Angular</strong></span>
+                <span><mark class="pill danger">Molt alt</mark></span>
+                <span><mark class="pill danger">Deficient (massa codi)</mark></span>
+                <span>Només si les <strong>polítiques tècniques</strong> del projecte m'hi obliguen</span>
+              </label>
+            </div>
+
+            <div class="choice-grid">
+              <fieldset class="choice-card">
+                <legend>Quanta llibertat ha de tenir?</legend>
+                <label><input type="radio" name="strictness" value="balanced" checked /> <strong>Equilibrada:</strong> proposa bones decisions i respecta el projecte</label>
+                <label><input type="radio" name="strictness" value="strict" /> <strong>Estricta:</strong> segueix les normes encara que limiti opcions</label>
+                <label><input type="radio" name="strictness" value="flexible" /> <strong>Flexible:</strong> prioritza avançar ràpid i adaptar-se</label>
+              </fieldset>
+
+              <fieldset class="choice-card">
+                <legend>On s'hauria de poder publicar?</legend>
+                <label><input type="radio" name="deployment" value="github" checked /> <strong>GitHub Pages</strong> (només frontend)</label>
+                <label><input type="radio" name="deployment" value="build" /> Una <strong>app moderna</strong> amb procés de construcció</label>
+                <label><input type="radio" name="deployment" value="existing" /> Depèn del <strong>projecte existent</strong></label>
+              </fieldset>
+            </div>
+            <div class="choice-grid dependency-env-grid">
+              <fieldset class="choice-card">
+                <legend><strong>Instal·lació de dependències</strong></legend>
+                <label><input type="checkbox" name="noInstallDeps" checked /> <strong>No instal·lar dependències externes</strong></label>
+                <p class="field-help">Aquesta opció permet llibreries carregades <strong>directament al navegador</strong>, com Vue 3 o D3.js via enllaç, sempre que no requereixin instal·lació local</p>
+              </fieldset>
+
+              <fieldset class="choice-card virtual-env-card">
+                <legend><strong>Entorn virtual del projecte</strong></legend>
+                <div class="choice-grid compact-grid">
+                  <label><input type="radio" name="virtualEnvTool" value="none" checked /> <strong>Cap entorn virtual</strong></label>
+                  <label><input type="radio" name="virtualEnvTool" value="conda" /> <strong>Conda o Anaconda</strong></label>
+                  <label><input type="radio" name="virtualEnvTool" value="venv" /> <strong>Carpeta .venv o venv</strong></label>
+                  <label><input type="radio" name="virtualEnvTool" value="custom" /> <strong>Personalitzar</strong></label>
+                </div>
+                <label class="field-block inline-field" id="virtualEnvNameField">
+                  <span id="virtualEnvNameLabel">Nom de l'entorn virtual</span>
+                  <input type="text" name="virtualEnvName" placeholder="ex. entorn_virtual, .venv, agent_env" />
+                </label>
+                <p class="field-help" id="virtualEnvHelp">Si indiques <strong>eina</strong> i <strong>nom</strong>, l'AGENT.md inclourà ordres d'activació concretes, per exemple <code>conda activate entorn_virtual</code></p>
+              </fieldset>
+            </div>
+          </section>
+
+          <section class="wizard-step" data-step="1">
+            <div class="section-heading">
+              <p class="eyebrow">Pas 2</p>
+              <h2>Defineix el <strong>tipus de frontend</strong></h2>
+              <p>Tria l'<strong>escenari principal</strong> que l'agent haurà de prioritzar. Les funcions tècniques específiques, com grafs o backend, es configuren al <strong>pas següent</strong></p>
+            </div>
+
+            <div class="option-grid use-grid">
+              <label class="toggle-card"><input type="radio" name="uses" value="dashboard" checked /><span><strong>Dashboard</strong></span><small>Vistes de dades, filtres, taules, mètriques i indicadors</small></label>
+              <label class="toggle-card"><input type="radio" name="uses" value="projectLanding" /><span><strong>Landing page per projectes</strong></span><small>Pàgina de presentació clara per explicar objectiu, valor i resultats</small></label>
+              <label class="toggle-card"><input type="radio" name="uses" value="interfaceUpgrade" /><span><strong>Millora d'interfícies existents</strong></span><small>Per modernitzar una implementació prèvia, per exemple Streamlit</small></label>
+              <label class="toggle-card"><input type="radio" name="uses" value="notebookReports" /><span><strong>Informes visuals tipus Notebook</strong></span><small>Relat visual amb seccions, resultats, gràfics i conclusions</small></label>
+            </div>
+          </section>
+
+          <section class="wizard-step" data-step="2">
+            <div class="section-heading">
+              <p class="eyebrow">Pas 3</p>
+              <h2><strong>Ajusta el disseny</strong></h2>
+              <p>Defineix el <strong>comportament visual</strong> de l'agent sense convertir els colors corporatius en una obligació de tema clar</p>
+            </div>
+
+            <div class="choice-grid">
+              <fieldset class="choice-card">
+                <legend>Tema preferit</legend>
+                <label class="requires-existing-frontend"><input type="radio" name="theme" value="existing" /> Respectar el frontend existent</label>
+                <label><input type="radio" name="theme" value="light" /> Clar</label>
+                <label><input type="radio" name="theme" value="dark" /> Fosc</label>
+                <label><input type="radio" name="theme" value="context" checked /> L'agent pot triar el més adequat</label>
+                <p class="field-help" id="themeHelp">L'opció de respectar el frontend existent només s'activa si has seleccionat millora d'interfícies existents</p>
+              </fieldset>
+
+              <fieldset class="choice-card">
+                <legend>Ús dels <strong>colors corporatius d'Eurecat</strong></legend>
+                <label><input type="radio" name="brandUse" value="accent" /> <strong>Només accents:</strong> focus, botons, selecció i detalls</label>
+                <label><input type="radio" name="brandUse" value="subtle" /> <strong>Presència subtil:</strong> accents i alguns elements de jerarquia</label>
+                <label><input type="radio" name="brandUse" value="none" checked /> <strong>No aplicar colors d'Eurecat:</strong> sense utilitzar els colors corporatius</label>
+              </fieldset>
+            </div>
+
+            <div class="choice-grid">
+              <fieldset class="choice-card">
+                <legend>Tipus d'experiència</legend>
+                <label><input type="radio" name="experience" value="operational" checked /> <strong>Operativa:</strong> clara, funcional i eficient</label>
+                <label><input type="radio" name="experience" value="presentation" /> <strong>Presentació:</strong> més visual i explicativa</label>
+                <label><input type="radio" name="experience" value="exploratory" /> <strong>Exploració:</strong> més text, context i informació en general</label>
+              </fieldset>
+
+              <fieldset class="choice-card density-card">
+                <legend>Densitat de la interfície</legend>
+                <label><input type="radio" name="density" value="comfortable" checked /> <strong>Còmoda</strong></label>
+                <label><input type="radio" name="density" value="compact" /> <strong>Compacta</strong></label>
+                <label><input type="radio" name="density" value="spacious" /> <strong>Àmplia</strong></label>
+              </fieldset>
+            </div>
+          </section>
+
+          <section class="wizard-step" data-step="3">
+            <div class="section-heading">
+              <p class="eyebrow">Pas 4</p>
+              <h2>Configura <strong>funcions i comportament</strong></h2>
+              <p>Aquestes opcions afegeixen <strong>instruccions específiques</strong> al document final. Les <strong>bones pràctiques bàsiques</strong> sempre s'inclouen</p>
+            </div>
+
+            <div class="option-grid">
+              <label class="toggle-card"><input type="checkbox" name="features" value="kg" /><span><strong>Instruccions específiques per knowledge graph</strong></span><small>Utilitzar D3.js, interacció, layouts adequats, llegenda i accessibilitat</small></label>
+              <label class="toggle-card"><input type="checkbox" name="features" value="unicode" checked /><span><strong>Multilingüe i accents</strong></span><small>Preservar UTF-8, català, castellà, anglès i textos amb diacrítics</small></label>
+              <label class="toggle-card"><input type="checkbox" name="features" value="licenses" checked /><span><strong>Control de llicències</strong></span><small>Afegir llibreries només si la llicència és compatible</small></label>
+              <label class="toggle-card"><input type="checkbox" name="features" value="outputFormats" /><span><strong>Incloure formats de sortida</strong></span><small>Generar instruccions per exports o dades descarregables</small></label>
+            </div>
+
+            <fieldset class="choice-card full-width output-format-card" id="outputFormatsPanel">
+              <legend>Formats de sortida</legend>
+              <label><input type="checkbox" name="outputFormats" value="json" /> <strong>JSON</strong></label>
+              <label><input type="checkbox" name="outputFormats" value="csv" /> <strong>CSV</strong></label>
+            </fieldset>
+
+            <fieldset class="choice-card full-width">
+              <legend><strong>Backend del projecte</strong></legend>
+              <label><input type="radio" name="backend" value="none" checked /> <strong>No cal backend:</strong> per aquest agent</label>
+              <label><input type="radio" name="backend" value="existing" /> <strong>Ja hi ha backend creat:</strong> l'agent l'ha d'examinar i reutilitzar endpoints o funcions disponibles</label>
+              <label><input type="radio" name="backend" value="fastapi" /> <strong>No hi ha backend i el projecte en necessita un:</strong> l'agent ha de crear un backend amb FastAPI</label>
+            </fieldset>
+
+            <fieldset class="choice-card full-width">
+              <legend>Resposta esperada de l'agent</legend>
+              <label><input type="radio" name="responseStyle" value="concise" checked /> <strong>Curta i pràctica:</strong> enfocada a implementació directa i correcció posterior</label>
+              <label><input type="radio" name="responseStyle" value="guided" /> <strong>Guiada:</strong> l'agent pregunta abans d'implementar si hi ha dubtes</label>
+              <label><input type="radio" name="responseStyle" value="planFirst" /> <strong>Revisió rigorosa:</strong> l'agent genera un pla d'actuació i espera feedback abans d'implementar</label>
+            </fieldset>
+          </section>
+
+          <section class="wizard-step" data-step="4">
+            <div class="section-heading">
+              <p class="eyebrow">Pas 5</p>
+              <div class="section-title-row">
+                <h2><strong>Revisa el document generat</strong></h2>
+                <button type="button" class="header-link-button" id="openInstallInstructionsButton">
+                  Instruccions d'instal·lació
+                </button>
+              </div>
+              <p>Pots <strong>copiar-lo</strong> o <strong>descarregar-lo</strong>. Les instruccions generades apareixen aquí i s'actualitzen si tornes enrere i canvies qualsevol opció</p>
+            </div>
+
+            <div class="document-layout">
+              <div class="document-meta">
+                <div class="group-heading">
+                  <p class="eyebrow">Document</p>
+                  <h3>Identitat de l'agent</h3>
+                </div>
+                <label class="field-block">
+                  <span>Nom de l'agent</span>
+                  <input type="text" name="agentName" placeholder="Ex. Frontend Agent Personalitzat" required />
+                </label>
+                <label class="field-block">
+                  <span>Descripció curta</span>
+                  <textarea name="agentDescription" rows="4" placeholder="Ex. Agent per crear frontends accessibles, modulars i fàcils de mantenir" required></textarea>
+                </label>
+              </div>
+
+              <div class="export-actions">
+                <button type="button" class="primary-action" id="copyButton">Copiar AGENT.md</button>
+                <button type="button" class="secondary-action" id="downloadButton">Descarregar fitxer</button>
+              </div>
+
+              <div class="document-preview-card">
+                <div class="document-preview-toolbar">
+                  <div>
+                    <p class="eyebrow"><strong>Instruccions generades</strong></p>
+                    <h3>AGENT.md</h3>
+                  </div>
+                  <span id="documentWordCount">0 paraules</span>
+                </div>
+                <pre id="documentPreview" tabindex="0"></pre>
+              </div>
+            </div>
+
+            <p class="feedback" id="feedback" role="status"></p>
+          </section>
+        </form>
+
+        <nav class="wizard-actions" aria-label="Navegació del configurador" hidden>
+          <button type="button" class="secondary-action" id="prevButton">Enrere</button>
+          <button type="button" class="primary-action" id="nextButton">Continuar</button>
+        </nav>
+      </section>
+    </main>
+    <div class="modal-backdrop" id="previewModal" hidden>
+      <section class="preview-modal" role="dialog" aria-modal="true" aria-labelledby="previewModalTitle">
+        <div class="preview-toolbar">
+          <div><p class="eyebrow">Sortida</p><h2 id="previewModalTitle">AGENT.md</h2></div>
+          <div class="modal-actions"><span id="wordCount">0 paraules</span><button type="button" class="icon-button" id="closePreviewButton" aria-label="Tancar preview">&times;</button></div>
+        </div>
+        <pre id="modalMarkdownPreview" tabindex="0"></pre>
+      </section>
+    </div>
+
+    <div class="modal-backdrop" id="installInstructionsModal" hidden>
+      <section class="preview-modal install-modal" role="dialog" aria-modal="true" aria-labelledby="installInstructionsTitle">
+        <div class="preview-toolbar">
+          <div><p class="eyebrow">Instal·lació</p><h2 id="installInstructionsTitle">Utilitzar l'agent</h2></div>
+          <div class="modal-actions"><button type="button" class="icon-button" id="closeInstallInstructionsButton" aria-label="Tancar instruccions">&times;</button></div>
+        </div>
+        <div class="install-instructions-content" tabindex="0">
+          <section>
+            <h3>GitHub Copilot</h3>
+            <ol>
+              <li>Copia o descarrega el document generat des d'aquesta pàgina.</li>
+              <li>Dins del repositori on vols utilitzar l'agent, crea la carpeta <code>.github/agents</code> si encara no existeix.</li>
+              <li>Desa el fitxer dins d'aquesta carpeta amb un nom descriptiu, per exemple <code>.github/agents/frontend-agent.md</code>.</li>
+              <li>Quan treballis amb Copilot, selecciona o referencia aquest agent des de l'entorn de GitHub Copilot que estiguis utilitzant.</li>
+            </ol>
+          </section>
+          <section>
+            <h3>Codex</h3>
+            <ol>
+              <li>Copia o descarrega el document generat.</li>
+              <li>Desa'l a l'arrel del projecte amb el nom exacte <code>AGENT.md</code>.</li>
+              <li>Obre Codex dins d'aquest projecte perquè carregui automàticament les instruccions de l'arxiu.</li>
+              <li>Si ja existeix un <code>AGENT.md</code>, revisa'l abans de substituir-lo i fusiona les instruccions que vulguis conservar.</li>
+            </ol>
+          </section>
+        </div>
+      </section>
+    </div>
+
+    <script defer src="js/app.js"></script>
+  </body>
+</html>
